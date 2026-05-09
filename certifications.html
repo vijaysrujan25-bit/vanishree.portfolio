@@ -1,63 +1,51 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Certifications | Vanishree Portfolio</title>
-  <link rel="stylesheet" href="css/style.css">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vanishree - Certifications</title>
+    <link rel="stylesheet" href="styles.css">
+    <meta name="description" content="Certifications earned by Vanishree.">
 </head>
 <body>
-  <nav class="navbar">
-    <div class="container">
-      <a href="index.html" class="logo">Vanishree<span class="text-gradient">.</span></a>
-      <button class="hamburger" aria-label="Toggle Navigation">
-        <i class="fas fa-bars"></i>
-      </button>
-      <ul class="nav-links">
-        <li><a href="index.html">Home</a></li>
-        <li><a href="about.html">About</a></li>
-        <li><a href="projects.html">Projects</a></li>
-        <li><a href="education.html">Education</a></li>
-        <li><a href="certifications.html">Certifications</a></li>
-      </ul>
-    </div>
-  </nav>
+    <header>
+        <a href="index.html" class="logo">Vanishree.</a>
+        <div class="hamburger">☰</div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="projects.html">Projects</a></li>
+                <li><a href="education.html">Education</a></li>
+                <li><a href="certifications.html">Certifications</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
 
-  <section class="page-section">
-    <div class="container">
-      <div class="page-header reveal">
-        <h1>My <span class="text-gradient">Certifications</span></h1>
-        <p>Professional certifications and achievements that validate my skills.</p>
-      </div>
+    <main>
+        <h2 class="section-title fade-in">Certifications</h2>
+        <p style="text-align:center; color:#aaa; margin-bottom:40px;" class="fade-in">More certificates will be added soon.</p>
+        <section class="cert-grid fade-in">
+            <div class="cert-card">
+                <div class="cert-icon">🏆</div>
+                <h3>Professional Certification</h3>
+                <p style="color:#aaa; margin: 10px 0;">Issuing Authority</p>
+                <a href="#" class="btn btn-outline" style="padding: 5px 15px; font-size: 0.8rem;">View Certificate</a>
+            </div>
+            <div class="cert-card">
+                <div class="cert-icon">🎓</div>
+                <h3>Advanced Training</h3>
+                <p style="color:#aaa; margin: 10px 0;">Tech Institute</p>
+                <a href="#" class="btn btn-outline" style="padding: 5px 15px; font-size: 0.8rem;">View Certificate</a>
+            </div>
+        </section>
+    </main>
 
-      <div class="card-grid">
-        <div class="card reveal" style="display: flex; flex-direction: column; justify-content: space-between; align-items: flex-start;">
-          <div>
-            <i class="fas fa-certificate fa-3x" style="color: var(--accent); margin-bottom: 1.5rem;"></i>
-            <h3>Professional Web Developer</h3>
-            <p class="text-muted" style="margin-bottom: 1.5rem;">Issued by Tech Academy<br>Earned: 2023</p>
-          </div>
-          <!-- Placeholder to view certificate -->
-          <a href="#" class="btn btn-outline" style="padding: 0.5rem 1rem; font-size: 0.9rem;" onclick="alert('Certificate view functionality will be linked here once the file is added.')"><i class="fas fa-eye"></i> View Certificate</a>
-        </div>
-        
-        <div class="card reveal" style="transition-delay: 0.1s; display: flex; flex-direction: column; justify-content: space-between; align-items: flex-start;">
-          <div>
-            <i class="fas fa-certificate fa-3x" style="color: var(--accent); margin-bottom: 1.5rem;"></i>
-            <h3>Data Structures & Algorithms</h3>
-            <p class="text-muted" style="margin-bottom: 1.5rem;">Issued by Coding Platform<br>Earned: 2022</p>
-          </div>
-          <a href="#" class="btn btn-outline" style="padding: 0.5rem 1rem; font-size: 0.9rem;" onclick="alert('Certificate view functionality will be linked here once the file is added.')"><i class="fas fa-eye"></i> View Certificate</a>
-        </div>
-      </div>
-      
-      <div class="reveal" style="text-align: center; margin-top: 4rem; transition-delay: 0.3s;">
-        <p class="text-muted">More certificates will be added soon.</p>
-      </div>
-    </div>
-  </section>
+    <footer>
+        <p>&copy; 2026 Vanishree. All rights reserved.</p>
+    </footer>
 
-  <script src="js/main.js"></script>
+    <script src="script.js"></script>
 </body>
 </html>

@@ -1,61 +1,62 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Projects | Vanishree Portfolio</title>
-  <link rel="stylesheet" href="css/style.css">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vanishree - Projects</title>
+    <link rel="stylesheet" href="styles.css">
+    <meta name="description" content="Portfolio projects by Vanishree.">
 </head>
 <body>
-  <nav class="navbar">
-    <div class="container">
-      <a href="index.html" class="logo">Vanishree<span class="text-gradient">.</span></a>
-      <button class="hamburger" aria-label="Toggle Navigation">
-        <i class="fas fa-bars"></i>
-      </button>
-      <ul class="nav-links">
-        <li><a href="index.html">Home</a></li>
-        <li><a href="about.html">About</a></li>
-        <li><a href="projects.html">Projects</a></li>
-        <li><a href="education.html">Education</a></li>
-        <li><a href="certifications.html">Certifications</a></li>
-      </ul>
-    </div>
-  </nav>
+    <header>
+        <a href="index.html" class="logo">Vanishree.</a>
+        <div class="hamburger">☰</div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="projects.html">Projects</a></li>
+                <li><a href="education.html">Education</a></li>
+                <li><a href="certifications.html">Certifications</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
 
-  <section class="page-section">
-    <div class="container">
-      <div class="page-header reveal">
-        <h1>My <span class="text-gradient">Projects</span></h1>
-        <p>A selection of recent work and technical achievements.</p>
-      </div>
+    <main>
+        <h2 class="section-title fade-in">My Projects</h2>
+        <section class="projects-grid fade-in">
+            <div class="project-card">
+                <div class="project-image" style="background-image: url('https://images.unsplash.com/photo-1517694712202-14dd9538aa97?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=60');"></div>
+                <div class="project-info">
+                    <h3>Project One</h3>
+                    <p>A comprehensive web application demonstrating modern architectural patterns and clean code.</p>
+                    <a href="#" class="btn" style="padding: 8px 20px; font-size: 0.9rem;">View Details</a>
+                </div>
+            </div>
+            <div class="project-card">
+                <div class="project-image" style="background-image: url('https://images.unsplash.com/photo-1498050108023-c5249f4df085?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=60');"></div>
+                <div class="project-info">
+                    <h3>Project Two</h3>
+                    <p>An innovative solution designed to streamline workflows and boost productivity.</p>
+                    <a href="#" class="btn" style="padding: 8px 20px; font-size: 0.9rem;">View Details</a>
+                </div>
+            </div>
+            <div class="project-card">
+                <div class="project-image" style="background-image: url('https://images.unsplash.com/photo-1555066931-4365d14bab8c?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=60');"></div>
+                <div class="project-info">
+                    <h3>Project Three</h3>
+                    <p>A data-driven analytics dashboard providing actionable insights for business users.</p>
+                    <a href="#" class="btn" style="padding: 8px 20px; font-size: 0.9rem;">View Details</a>
+                </div>
+            </div>
+        </section>
+    </main>
 
-      <div class="card-grid">
-        <div class="card reveal">
-          <div class="meta">Web Development</div>
-          <h3>E-Commerce Platform</h3>
-          <p class="text-muted" style="margin-bottom: 1.5rem;">A modern online store with a seamless checkout process and inventory management.</p>
-          <a href="#" class="btn btn-outline" style="padding: 0.5rem 1rem; font-size: 0.9rem;">View Details</a>
-        </div>
-        
-        <div class="card reveal" style="transition-delay: 0.1s;">
-          <div class="meta">Data Analysis</div>
-          <h3>Sales Dashboard</h3>
-          <p class="text-muted" style="margin-bottom: 1.5rem;">Interactive data visualization dashboard that tracks real-time sales metrics.</p>
-          <a href="#" class="btn btn-outline" style="padding: 0.5rem 1rem; font-size: 0.9rem;">View Details</a>
-        </div>
+    <footer>
+        <p>&copy; 2026 Vanishree. All rights reserved.</p>
+    </footer>
 
-        <div class="card reveal" style="transition-delay: 0.2s;">
-          <div class="meta">Mobile App</div>
-          <h3>Task Manager App</h3>
-          <p class="text-muted" style="margin-bottom: 1.5rem;">A productivity app to manage daily tasks with notifications and collaboration features.</p>
-          <a href="#" class="btn btn-outline" style="padding: 0.5rem 1rem; font-size: 0.9rem;">View Details</a>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <script src="js/main.js"></script>
+    <script src="script.js"></script>
 </body>
 </html>

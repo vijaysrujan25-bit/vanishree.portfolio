@@ -1,55 +1,48 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Vanishree | Professional Portfolio</title>
-  <meta name="description" content="Professional portfolio of Vanishree, showcasing projects, education, and skills.">
-  <link rel="stylesheet" href="css/style.css">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vanishree - Home</title>
+    <link rel="stylesheet" href="styles.css">
+    <meta name="description" content="Professional portfolio of Vanishree">
 </head>
 <body>
+    <header>
+        <a href="index.html" class="logo">Vanishree.</a>
+        <div class="hamburger">☰</div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="projects.html">Projects</a></li>
+                <li><a href="education.html">Education</a></li>
+                <li><a href="certifications.html">Certifications</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
 
-  <!-- Navbar -->
-  <nav class="navbar">
-    <div class="container">
-      <a href="index.html" class="logo">Vanishree<span class="text-gradient">.</span></a>
-      <button class="hamburger" aria-label="Toggle Navigation">
-        <i class="fas fa-bars"></i>
-      </button>
-      <ul class="nav-links">
-        <li><a href="index.html">Home</a></li>
-        <li><a href="about.html">About</a></li>
-        <li><a href="projects.html">Projects</a></li>
-        <li><a href="education.html">Education</a></li>
-        <li><a href="certifications.html">Certifications</a></li>
-      </ul>
-    </div>
-  </nav>
+    <main>
+        <section class="hero fade-in">
+            <div class="hero-content">
+                <h1>Hello, I'm <br><span>Vanishree</span></h1>
+                <p>A passionate professional building high-quality solutions with modern technologies.</p>
+                <div>
+                    <a href="projects.html" class="btn">View Projects</a>
+                    <a href="contact.html" class="btn btn-outline">Contact Me</a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <img src="photo.jpeg" alt="Vanishree Profile Photo">
+            </div>
+        </section>
+    </main>
 
-  <!-- Hero Section -->
-  <section id="home" class="hero">
-    <div class="container">
-      <div class="hero-content reveal">
-        <h3 class="text-muted" style="font-size: 1.5rem; margin-bottom: 0.5rem; font-weight: 500;">Hello, I'm</h3>
-        <h1>Vanishree</h1>
-        <h2 style="text-align: left; margin-bottom: 1.5rem; font-size: 2rem;">A Passionate Professional</h2>
-        <p style="max-width: 600px; font-size: 1.1rem; color: var(--text-muted); margin-bottom: 2rem;">
-          Welcome to my digital space. I build beautiful, responsive, and user-centric digital experiences. Explore my work and let's create something amazing together.
-        </p>
-        <div class="btn-group">
-          <a href="assets/resume.jpeg" target="_blank" class="btn btn-primary"><i class="fas fa-download"></i> View Resume</a>
-          <a href="mailto:contact@vanishree.com" class="btn btn-outline"><i class="fas fa-envelope"></i> Contact Me</a>
-        </div>
-      </div>
-      <div class="hero-image reveal" style="transition-delay: 0.2s;">
-        <div class="image-wrapper">
-          <img src="assets/photo.jpeg" alt="Vanishree" />
-        </div>
-      </div>
-    </div>
-  </section>
+    <footer>
+        <p>&copy; 2026 Vanishree. All rights reserved.</p>
+    </footer>
 
-  <script src="js/main.js"></script>
+    <script src="script.js"></script>
 </body>
 </html>
